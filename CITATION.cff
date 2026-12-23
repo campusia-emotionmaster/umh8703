@@ -1,0 +1,39 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+type: software
+title: "umh8703: interactive labs for protein science and molecular modelling (EMOTION Erasmus Mundus Master)"
+version: "1.0.0"
+date-released: "2026-12-23"
+doi: "10.5281/zenodo.25584064"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.25584064"
+    description: "Concept DOI (all versions)"
+  - type: doi
+    value: "10.5281/zenodo.25584065"
+    description: "Version 1.0.0"
+license: MIT
+url: "https://campusia-emotionmaster.github.io/umh8703/"
+repository-code: "https://github.com/campusia-emotionmaster/umh8703"
+authors:
+  - family-names: "Borrás Rocher"
+    given-names: "Fernando"
+    affiliation: "Universidad Miguel Hernández de Elche"
+    orcid: "https://orcid.org/0000-0002-5519-4573"
+  - family-names: "Massarotti"
+    given-names: "Alberto"
+    affiliation: "Università del Piemonte Orientale"
+    orcid: "https://orcid.org/0000-0001-9306-8845"
+keywords:
+  - protein science
+  - molecular modelling
+  - isoelectric point
+  - enzyme kinetics
+  - protein-ligand binding
+  - molecular similarity
+  - virtual screening
+  - skin care
+  - virtual laboratory
+  - adaptive learning
+  - AI tutor
+  - EMOTION Erasmus Mundus
